@@ -4,7 +4,6 @@ Public resource index for [XKY Frame](https://xkyframe.com), a picture framing m
 
 **Canonical site:** [https://xkyframe.com](https://xkyframe.com)  
 **Docs Center:** [https://xkyframe.com/docs-center](https://xkyframe.com/docs-center)  
-**Industry news:** [https://xkyframe.com/news](https://xkyframe.com/news)  
 **Contact:** [chuan@xkyframe.com](mailto:chuan@xkyframe.com)
 
 ---
@@ -13,7 +12,7 @@ Public resource index for [XKY Frame](https://xkyframe.com), a picture framing m
 
 This repository deliberately contains an index, not mirrored article or datasheet text. Use the linked **xkyframe.com** pages for technical details, pricing discussions, distributor references, and SEO.
 
-This keeps one authoritative public version of every product page, case study, and news article while preserving GitHub as a verifiable company and technical-resource profile.
+This keeps one authoritative public version of every product page and case study while preserving GitHub as a verifiable company and technical-resource profile.
 
 To refresh locally (requires `XKYFRAME_GITHUB_TOKEN` in `.env.local`):
 
@@ -40,13 +39,12 @@ npm run publish-citations
 | **Installation** | NN300 / NC600 commissioning, HMI setup |
 | **Product datasheets** | NC600, NN300, CT series specifications |
 | **Case studies** | Throughput, automation, canvas stretcher lines |
-| **Industry news** | Current updates and commentary on xkyframe.com/news |
 
 ---
 
 ## Sync metadata
 
-- **Last sync:** 2026-12-18T06:21:21.350Z
+- **Last sync:** 2026-12-19T05:58:34.978Z
 - **Source:** [xkyframe.com/review](https://xkyframe.com/review)
 - **Profile:** [github.com/xkyframe](https://github.com/xkyframe)
 
