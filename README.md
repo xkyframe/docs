@@ -44,7 +44,7 @@ npm run publish-citations
 
 ## Sync metadata
 
-- **Last sync:** 2026-12-21T06:58:54.704Z
+- **Last sync:** 2026-12-22T07:22:38.271Z
 - **Source:** [xkyframe.com/review](https://xkyframe.com/review)
 - **Profile:** [github.com/xkyframe](https://github.com/xkyframe)
 
